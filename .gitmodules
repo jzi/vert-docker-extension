@@ -1,0 +1,3 @@
+[submodule "VERT"]
+	path = VERT
+	url = git@github.com:VERT-sh/VERT.git

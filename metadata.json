@@ -1,0 +1,16 @@
+{
+  "icon": "favicon.png",
+  "vm": {
+    "composefile": "docker-compose.yml",
+    "exposes": {
+      "socket": "backend.sock"
+    }
+  },
+  "ui": {
+    "dashboard-tab": {
+      "title": "Vert",
+      "src": "index.html",
+      "root": "ui"
+    }
+  }
+}
